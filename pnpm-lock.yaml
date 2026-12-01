@@ -179,8 +179,8 @@ importers:
         specifier: ^0.9.12
         version: 0.9.12(prettier-plugin-astro@1.1.2(prettier@3.10.1))(prettier@3.10.1)(typescript@6.0.3)
       '@iconify-json/devicon':
-        specifier: ^1.2.84
-        version: 1.2.84
+        specifier: ^1.2.85
+        version: 1.2.85
       '@iconify-json/fa6-brands':
         specifier: ^1.2.6
         version: 1.2.6
@@ -595,8 +595,8 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@iconify-json/devicon@1.2.84':
-    resolution: {integrity: sha512-8XIa/7LGZ8ThAxsJW+g3UqcbMJM+0+dKOJ15qMRFCEPvzQL9yag07ImOreXwakvGm9twh0Mtx5towu0wzV4OGA==}
+  '@iconify-json/devicon@1.2.85':
+    resolution: {integrity: sha512-tNO4QxKU9fd68Q9EkGuKQ3TKc302Q/WBbbAV+h7jQxwWztDUnjn0AaViD+KXzm93rRidJ9zemE209zuvTKkvdg==}
 
   '@iconify-json/fa6-brands@1.2.6':
     resolution: {integrity: sha512-twL3X4KWcxAhbc1vz/mIDsVr+CAItk1/EIfxKUVQtpv6O4eydk5KNYqTZWdvJNHGInUgd6vKg21aWfVgb5DXEg==}
@@ -3291,7 +3291,7 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@iconify-json/devicon@1.2.84':
+  '@iconify-json/devicon@1.2.85':
     dependencies:
       '@iconify/types': 2.0.0
 
